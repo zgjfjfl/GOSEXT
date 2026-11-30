@@ -1,4 +1,4 @@
-local Version = 1.09
+local Version = 1.10
 
 lastQ, lastW, lastE, lastR = 0, 0, 0, 0
 
@@ -17,7 +17,7 @@ end
 
 function IsReady(spell)
 	local spellData = myHero:GetSpellData(spell)
-	return spellData.currentCd == 0 and spellData.level > 0 and spellData.mana <= myHero.mana and Game.CanUseSpell(spell) == 0
+	return -- [[spellData.currentCd == 0 and ]]spellData.level > 0 and spellData.mana <= myHero.mana and Game.CanUseSpell(spell) == 0
 end
 
 function IsValid(unit)
